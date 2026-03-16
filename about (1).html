@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  align-items: center;    /* center horizontally */
+  background: radial-gradient(circle at top left,#a5d6a7,#2e7d32);
+  font-family: Arial;
+}
+
+.container {
+  background: white;
+  color: black;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 30px;
+  width: 70%;
+  min-height: 600px;       /* smaller height so it doesn’t look empty */
+  margin: 120px 0 40px 0;  /* top margin clears navbar, bottom margin adds gap */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+    /* NAVBAR */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to right, #4CAF50, #2E7D32);
+  padding: 15px 20px; /* Reduced horizontal padding */
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  box-sizing: border-box; /* Prevent overflow */
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+  background-color: rgba(0,0,0,0.2);
+}
+
+nav a:hover {
+  background-color: #1B5E20;
+  transform: scale(1.05);
+}
+
+
+}
+.page-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #4facfe;
+}
+.picture {
+    width:550px;
+    height:300px;
+    align-items:center;
+    margin: 0 auto;
+    position: absolute ;
+    top: 0 auto;
+    left: 25%;
+    margin-top:200px;
+    
+}
+
+h1{
+    margin:15px 0 5px;
+}
+
+.title{
+    color:gray;
+    font-size:30px;
+}
+
+.bio{
+    font-size:30px;
+    margin:15px 0;
+    color:#555;
+}
+
+</style>
+<body>
+  <header>
+  <div class="logo">Tururut Web</div>
+  <nav>
+    <a href="home.html"> Home</a> 
+    <a href="about.html">About</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="contact.html">Contact</a>
+    <a href="skills.html"> Skills </a>
+  </nav>
+</header>
+<div class="container">
+
+<img src="profile3.jpeg" class="profile-img">
+
+<h1>Hello! I am Marc</h1>
+<p class="title">11-CP Student</p>
+
+<p class="bio">
+Hi there! I am Marc 16 years old. My hobbies are playing volleyball and playing online games. From my appearance I may look mean but that was just my self defense for everyone so they won't talk to me lol.
+</p>
+</div>
+
+
+
+<div class="container">
+    <img src="hihehe.jpg" class="picture">
+  <p class="bio">
+      This is my parents, sadly my mom died when I was 3 years old. After she died my grandmother took care of me, and she was my motherfigure. I am so proud of them because they raised me well.
+  </p>
+</div>
+
+
+</body>
+</html>
